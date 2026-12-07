@@ -3,7 +3,7 @@ layout: default
 ---
 <header class="intro">
   <h1>{{ site.title }}</h1>
-  <p class="lede">The Local Data Journalism Initiative establishes partnerships between news organizations and university data science teams using the highest caliber data science and artificial intelligence tools and methodologies. This gallery highlights our published projects and provides links to see the work yourself.</p>
+  <p class="lede">The Local Data Journalism Initiative establishes partnerships between news organizations and university data science teams using the highest caliber tools and methodologies. This gallery highlights our published projects and provides links to see their code and impact in stories.</p>
 </header>
 
 <ol class="project-list">

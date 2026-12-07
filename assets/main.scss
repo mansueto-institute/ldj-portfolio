@@ -51,7 +51,9 @@ a:hover { color: #5a0000; text-decoration-thickness: 2px; }
 
 .project-images {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);  
+  grid-template-columns: repeat(auto-fit, minmax(240px, 420px));
+  justify-content: center;
+  max-width: 42rem; 
   gap: 1rem; margin-bottom: 1.5rem;
   figure { margin: 0; }
   img {
@@ -61,7 +63,6 @@ a:hover { color: #5a0000; text-decoration-thickness: 2px; }
     object-position: center;
   }
 }
-@media (max-width: 700px) { .project-images { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 450px) { .project-images { grid-template-columns: 1fr; } }
 
 figcaption { font-size: 0.88rem; color: #5c5c5c; margin-top: 0.4rem; }
