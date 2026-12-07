@@ -1,9 +1,12 @@
 ---
 title: ARPA Audit
 order: 6
-year: 2025
+year: 2024
 status: Completed
 team: Chicago Tribune
+images:
+  - src: /assets/images/arpa_audit.png
+    alt: ARPA Audit
 links:
   - label: Article Link
     url: https://www.chicagotribune.com/2026/09/13/illinois-pandemic-aid/

@@ -1,9 +1,12 @@
 ---
 title: Healthcare Pricing
-order: 4
-year: 2025
+order: 2
+year: 2026
 status: Completed
 team: Chicago Sun-Times
+images:
+  - src: /assets/images/healthcare_pricing.png
+    alt: Healthcare Pricing
 links:
   - label: View the dashboard
     url: https://healthcare.miurban-dashboards.org/

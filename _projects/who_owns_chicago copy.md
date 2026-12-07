@@ -1,6 +1,6 @@
 ---
 title: Who Owns Chicago?
-order: 2
+order: 3
 year: 2025
 status: Completed
 team: Chicago Sun-Times

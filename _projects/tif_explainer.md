@@ -1,6 +1,6 @@
 ---
 title: TIF Explainer
-order: 3
+order: 4
 year: 2025
 status: Completed
 team: Illinois Answers Project
